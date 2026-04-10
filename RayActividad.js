@@ -45,6 +45,17 @@ const texturepiso= loader.load("piso1.jpg");
 
 //--------------------------------------------------------------------------------
 
+const musica = document.createElement("audio");
+musica.src = "cancion.mp3"; // tu archivo
+musica.loop = true;
+musica.volume = 0.5;
+
+
+document.addEventListener("click", () => {
+    musica.play();
+});
+
+//-----------------------------------------------
 
 // Jugador 
 const geometry = new THREE.PlaneGeometry(6, 6);
